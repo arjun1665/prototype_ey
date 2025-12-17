@@ -1,7 +1,7 @@
 from typing import Dict
 import logging
 from datetime import datetime, timezone
-from ..db.models import Feedback, Booking
+from db.models import Feedback, Booking
 
 logger = logging.getLogger(__name__)
 

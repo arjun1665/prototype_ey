@@ -2,7 +2,7 @@ from typing import Dict, List
 import logging
 from datetime import datetime, timedelta, timezone
 import uuid
-from ..db.models import ServiceSlot, Booking
+from db.models import ServiceSlot, Booking
 
 logger = logging.getLogger(__name__)
 

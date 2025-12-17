@@ -1,8 +1,8 @@
 from typing import Dict, Tuple
 import numpy as np
-from ..ml.feature_engineering import FeatureEngineer
-from ..ml.xgboost_model import XGBoostPredictor
-from ..ml.lstm_model import LSTMModelWrapper
+from ml.feature_engineering import FeatureEngineer
+from ml.xgboost_model import XGBoostPredictor
+from ml.lstm_model import LSTMModelWrapper
 import logging
 
 logger = logging.getLogger(__name__)

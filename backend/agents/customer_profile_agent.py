@@ -1,6 +1,6 @@
 from typing import Dict, Optional
 import logging
-from ..db.models import Customer
+from db.models import Customer
 
 logger = logging.getLogger(__name__)
 

@@ -1,7 +1,7 @@
 from typing import Dict
 import logging
 from datetime import datetime, timezone
-from ..db.models import SecurityAudit
+from db.models import SecurityAudit
 
 logger = logging.getLogger(__name__)
 
